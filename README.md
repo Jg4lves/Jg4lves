@@ -8,26 +8,26 @@
 
 <img align="right" width="230" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="GIF animado sobre programação" />
 
-### 👨‍💻 `SobreMim.java`
+### `SobreMim.java`
 
 ```java
 public class Jg4lves implements Developer, SecurityEnthusiast {
 
-    String   formacao       = "Ciência da Computação (UFS) | Pós em Cibersegurança (PUC Minas)";
-    String[] trabalhandoCom = {"APIs REST & Microsserviços", "Sistemas Críticos", "Automação"};
-    String[] especialidades = {"Segurança de APIs", "Criptografia (JWE/JWT)", "Arquitetura Limpa"};
-    String[] hobbies        = {"Viajar", "Leitura", "Star Wars, Marvel & DC"};
+  String   formacao       = "Ciência da Computação (UFS) | Pós em Cibersegurança (PUC Minas)";
+  String[] trabalhandoCom = {"APIs REST & Microsserviços", "Sistemas Críticos", "Automação"};
+  String[] especialidades = {"Segurança de APIs", "Criptografia (JWE/JWT)"};
+  String[] hobbies        = {"Viajar", "Leitura", "Star Wars, Marvel & DC"};
 
-    @Override
-    public String filosofia() {
-        return "Funcionar é o começo. Ser seguro e escalável é o objetivo.";
-    }
+  @Override
+  public String filosofia() {
+      return "Foco, força e fé, no código e na vida.";
+  }
 }
 ```
 
 ---
 
-### 🖥️ Terminal
+### Terminal
 
 ```bash
 $ ./status.sh
@@ -39,7 +39,7 @@ $ ./status.sh
 
 ---
 
-### 🛠️ Arsenal
+### Arsenal
 
 <div align="center">
 
@@ -62,7 +62,7 @@ $ ./status.sh
 
 ---
 
-### 📊 Linguagens & Projetos
+### Linguagens & Projetos
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jg4lves&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Linguagens mais usadas" />
@@ -84,10 +84,10 @@ $ ./status.sh
 
 ---
 
-### 📫 Abrir conexão
+### Abrir conexão
 
 <details>
-<summary>🔒 <b>Acesso restrito: clique por sua conta e risco</b></summary>
+<summary><b>Acesso restrito: clique por sua conta e risco</b></summary>
 <br>
 
 ```text
