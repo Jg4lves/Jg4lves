@@ -1,12 +1,26 @@
 <div align="center">
-  <img width="100%" src="./header.svg" alt="Seu Nome, desenvolvedor full-stack e curioso de segurança" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./header-mobile.svg" />
+    <img width="100%" src="./header.svg" alt="João Guilherme, desenvolvedor full-stack" />
+  </picture>
 </div>
  
 <br>
  
 ---
 
-<img align="right" width="230" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="GIF animado sobre programação" />
+<picture>
+  <source
+    media="(max-width: 600px)"
+    srcset="./gif-oculto.svg"
+  />
+  <img
+    align="right"
+    width="230"
+    src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"
+    alt="GIF animado sobre programação"
+  />
+</picture>
 
 ### `SobreMim.java`
 
