@@ -22,7 +22,7 @@
   />
 </picture>
 
-### `SobreMim.java`
+### SobreMim.java
 
 ```java
 public class Jg4lves implements Developer, SecurityEnthusiast {
@@ -79,7 +79,11 @@ $ ./status.sh
 ### Linguagens & Projetos
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jg4lves&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8" alt="Linguagens mais usadas" />
+<img
+  width="350"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jg4lves&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=94A3B8"
+  alt="Linguagens mais usadas"
+/>
 </div>
 
 <br>
@@ -107,7 +111,6 @@ $ ./status.sh
 ```text
 > Acesso concedido.
 > Você clicou em um link suspeito. Lição de segurança nº 1. 😄
-> Recompensa: minha atenção. Me chama no LinkedIn!
 ```
 
 </details>
